@@ -1,0 +1,743 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "EventFlow - Microsserviços",
+  "collectionId": "ef-col-0001-4000-8000-000000000001",
+  "dateExported": "2026-11-26T18:50:00.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "ef-fld-0001-locais",
+      "name": "Servico Locais (5001)",
+      "containerId": "",
+      "created": "2026-11-26T18:50:00.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "ef-fld-0002-eventos",
+      "name": "Servico Eventos (5002)",
+      "containerId": "",
+      "created": "2026-11-26T18:50:00.000Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "ef-fld-0003-participantes",
+      "name": "Servico Participantes (5003)",
+      "containerId": "",
+      "created": "2026-11-26T18:50:00.000Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "ef-fld-0004-ingressos",
+      "name": "Servico Ingressos (5004)",
+      "containerId": "",
+      "created": "2026-11-26T18:50:00.000Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "ef-fld-0005-integracoes",
+      "name": "Integrações",
+      "containerId": "",
+      "created": "2026-11-26T18:50:00.000Z",
+      "sortNum": 50000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "ef-req-1001",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Health Check - Locais",
+      "url": "http://127.0.0.1:5001/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1002",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Listar Locais",
+      "url": "http://127.0.0.1:5001/locais",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1003",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Buscar Local por ID",
+      "url": "http://127.0.0.1:5001/locais/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1004",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Criar Local",
+      "url": "http://127.0.0.1:5001/locais",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Espaço Inovação Sul\",\n  \"cidade\": \"Criciúma\",\n  \"endereco\": \"Av. Centenário, 1200\",\n  \"capacidade_maxima\": 250,\n  \"ativo\": true\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1005",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Atualizar Local",
+      "url": "http://127.0.0.1:5001/locais/4",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"capacidade_maxima\": 280\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1006",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Alterar Status do Local",
+      "url": "http://127.0.0.1:5001/locais/4/status",
+      "method": "PATCH",
+      "sortNum": 60000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ativo\": true\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-1007",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0001-locais",
+      "name": "Remover Local",
+      "url": "http://127.0.0.1:5001/locais/4",
+      "method": "DELETE",
+      "sortNum": 70000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2001",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Health Check - Eventos",
+      "url": "http://127.0.0.1:5002/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2002",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Listar Eventos",
+      "url": "http://127.0.0.1:5002/eventos",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2003",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Buscar Evento por ID (com Local)",
+      "url": "http://127.0.0.1:5002/eventos/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2004",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Criar Evento",
+      "url": "http://127.0.0.1:5002/eventos",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Meetup Python Criciúma\",\n  \"categoria\": \"Tecnologia\",\n  \"descricao\": \"Encontro da comunidade Python e Flask\",\n  \"data_evento\": \"2026-12-20T19:30:00\",\n  \"preco_ingresso\": 35.0,\n  \"vagas_totais\": 80,\n  \"local_id\": 1\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2005",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Atualizar Evento",
+      "url": "http://127.0.0.1:5002/eventos/1",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"preco_ingresso\": 85.0\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2006",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Alterar Vagas do Evento",
+      "url": "http://127.0.0.1:5002/eventos/1/vagas",
+      "method": "PATCH",
+      "sortNum": 60000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"delta\": -1\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2007",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Alterar Status do Evento",
+      "url": "http://127.0.0.1:5002/eventos/4/status",
+      "method": "PATCH",
+      "sortNum": 70000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"ATIVO\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-2008",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0002-eventos",
+      "name": "Remover Evento",
+      "url": "http://127.0.0.1:5002/eventos/4",
+      "method": "DELETE",
+      "sortNum": 80000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3001",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Health Check - Participantes",
+      "url": "http://127.0.0.1:5003/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3002",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Listar Participantes",
+      "url": "http://127.0.0.1:5003/participantes",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3003",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Buscar Participante por ID",
+      "url": "http://127.0.0.1:5003/participantes/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3004",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Criar Participante",
+      "url": "http://127.0.0.1:5003/participantes",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Lucas Pereira\",\n  \"email\": \"lucas.pereira@eventflow.local\",\n  \"cpf\": \"444.444.444-44\",\n  \"preferencias_categoria\": \"Tecnologia\",\n  \"ativo\": true\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3005",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Atualizar Participante",
+      "url": "http://127.0.0.1:5003/participantes/4",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"preferencias_categoria\": \"Tecnologia, Música\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3006",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Alterar Pontos do Participante",
+      "url": "http://127.0.0.1:5003/participantes/1/pontos",
+      "method": "PATCH",
+      "sortNum": 60000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"delta\": 5\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3007",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Listar Notificações do Participante",
+      "url": "http://127.0.0.1:5003/participantes/1/notificacoes",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-3008",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0003-participantes",
+      "name": "Recomendações IA para Participante",
+      "url": "http://127.0.0.1:5003/participantes/1/recomendacoes",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4001",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Health Check - Ingressos",
+      "url": "http://127.0.0.1:5004/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4002",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Listar Ingressos",
+      "url": "http://127.0.0.1:5004/ingressos",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4003",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Buscar Ingresso por ID",
+      "url": "http://127.0.0.1:5004/ingressos/1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4004",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Emitir Ingresso",
+      "url": "http://127.0.0.1:5004/ingressos",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"evento_id\": 1,\n  \"participante_id\": 1,\n  \"quantidade\": 2\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4005",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Cancelar Ingresso",
+      "url": "http://127.0.0.1:5004/ingressos/2/cancelar",
+      "method": "PATCH",
+      "sortNum": 50000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-4006",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0004-ingressos",
+      "name": "Consultar Fila Outbox",
+      "url": "http://127.0.0.1:5004/eventos-fila",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5001",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "01 - Busca 1: Consultar Evento Enriquecido com Local (GET)",
+      "url": "http://127.0.0.1:5002/eventos/1",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "X-Correlation-ID", "value": "demo-busca-1" }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5002",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "02 - Busca 1 (Sucesso): Criar Evento Validando Local Ativo",
+      "url": "http://127.0.0.1:5002/eventos",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "X-Correlation-ID", "value": "demo-criar-evento" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Hackathon SATC Microsserviços\",\n  \"categoria\": \"Tecnologia\",\n  \"descricao\": \"Maratona de programação distribuída\",\n  \"data_evento\": \"2026-12-22T09:00:00\",\n  \"preco_ingresso\": 50.0,\n  \"vagas_totais\": 100,\n  \"local_id\": 1\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5003",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "03 - Busca 1 (Erro 422): Criar Evento em Local Inativo",
+      "url": "http://127.0.0.1:5002/eventos",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "X-Correlation-ID", "value": "demo-local-inativo" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Evento Bloqueado\",\n  \"categoria\": \"Cultura\",\n  \"data_evento\": \"2026-12-23T19:00:00\",\n  \"preco_ingresso\": 60.0,\n  \"vagas_totais\": 50,\n  \"local_id\": 3\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5004",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "04 - Busca 1 (Erro 422): Capacidade do Local Excedida",
+      "url": "http://127.0.0.1:5002/eventos",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "X-Correlation-ID", "value": "demo-capacidade" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Mega Show Lotação Excedida\",\n  \"categoria\": \"Música\",\n  \"data_evento\": \"2026-12-24T21:00:00\",\n  \"preco_ingresso\": 120.0,\n  \"vagas_totais\": 999,\n  \"local_id\": 1\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5005",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "05 - Busca 2 + Alteração (Erro 422): Participante Inativo",
+      "url": "http://127.0.0.1:5004/ingressos",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "X-Correlation-ID", "value": "demo-part-inativo" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"evento_id\": 1,\n  \"participante_id\": 3,\n  \"quantidade\": 1\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5006",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "06 - Busca 2 + Alteração (Sucesso): Emitir Ingresso Orquestrado",
+      "url": "http://127.0.0.1:5004/ingressos",
+      "method": "POST",
+      "sortNum": 60000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "X-Correlation-ID", "value": "demo-emitir-ingresso" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"evento_id\": 1,\n  \"participante_id\": 1,\n  \"quantidade\": 3\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5007",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "07 - Conferir Vagas Decrementadas no Evento",
+      "url": "http://127.0.0.1:5002/eventos/1",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5008",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "08 - Conferir Pontos Creditados no Participante",
+      "url": "http://127.0.0.1:5003/participantes/1",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5009",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "09 - Conferir Notificação Assíncrona Entregue",
+      "url": "http://127.0.0.1:5003/participantes/1/notificacoes",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5010",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "10 - Conferir Status Outbox na Fila",
+      "url": "http://127.0.0.1:5004/eventos-fila",
+      "method": "GET",
+      "sortNum": 100000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5011",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "11 - Recomendações Inteligentes (Participantes -> Eventos)",
+      "url": "http://127.0.0.1:5003/participantes/1/recomendacoes",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "X-Correlation-ID", "value": "demo-recomendacao-ia" }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ef-req-5012",
+      "colId": "ef-col-0001-4000-8000-000000000001",
+      "containerId": "ef-fld-0005-integracoes",
+      "name": "12 - Alteração Reversa (Saga): Cancelar Ingresso e Estornar",
+      "url": "http://127.0.0.1:5004/ingressos/2/cancelar",
+      "method": "PATCH",
+      "sortNum": 120000,
+      "created": "2026-11-26T18:50:00.000Z",
+      "modified": "2026-11-26T18:50:00.000Z",
+      "headers": [
+        { "name": "X-Correlation-ID", "value": "demo-cancelamento" }
+      ],
+      "params": [],
+      "tests": []
+    }
+  ]
+}

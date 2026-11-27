@@ -1,0 +1,58 @@
+services:
+  - type: web
+    name: eventflow-servico-locais
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir servico_locais app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
+    envVars:
+      - key: SEED_DB
+        value: "true"
+
+  - type: web
+    name: eventflow-servico-eventos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir servico_eventos app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
+    envVars:
+      - key: SEED_DB
+        value: "true"
+      - key: REQUEST_TIMEOUT
+        value: "15.0"
+      - key: LOCAIS_SERVICE_URL
+        value: https://eventflow-servico-locais.onrender.com
+
+  - type: web
+    name: eventflow-servico-participantes
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir servico_participantes app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
+    envVars:
+      - key: SEED_DB
+        value: "true"
+      - key: REQUEST_TIMEOUT
+        value: "15.0"
+      - key: EVENTOS_SERVICE_URL
+        value: https://eventflow-servico-eventos.onrender.com
+
+  - type: web
+    name: eventflow-servico-ingressos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir servico_ingressos app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /health
+    envVars:
+      - key: SEED_DB
+        value: "true"
+      - key: REQUEST_TIMEOUT
+        value: "15.0"
+      - key: EVENTOS_SERVICE_URL
+        value: https://eventflow-servico-eventos.onrender.com
+      - key: PARTICIPANTES_SERVICE_URL
+        value: https://eventflow-servico-participantes.onrender.com
