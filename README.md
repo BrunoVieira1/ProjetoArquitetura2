@@ -1,3 +1,5 @@
+Grupo: bruno vieira, ruan fiori, matheus ramos
+
 # EventFlow — Plataforma de Gestão de Eventos e Bilheteria em Microsserviços
 
 Projeto desenvolvido para a disciplina **Arquitetura de Software** (Centro Universitário SATC) utilizando **Python**, **Flask**, **Flask-SQLAlchemy**, **SQLite** e **Requests**, seguindo a arquitetura de microsserviços independentes com comunicação HTTP síncrona, mensageria assíncrona (Outbox + Fila), tratamento de falhas distribuídas (Retry + Saga com Compensação), observabilidade com `X-Correlation-ID` e recomendações com Inteligência Artificial.
